@@ -1,0 +1,5 @@
+D:\WindowsFormsApplication2\obj\Debug\WindowsFormsApplication2.csproj.AssemblyReference.cache
+D:\WindowsFormsApplication2\obj\Debug\safeprojectname.Form1.resources
+D:\WindowsFormsApplication2\obj\Debug\$safeprojectname$.Properties.Resources.resources
+D:\WindowsFormsApplication2\obj\Debug\WindowsFormsApplication2.csproj.GenerateResource.cache
+D:\WindowsFormsApplication2\obj\Debug\WindowsFormsApplication2.csproj.CoreCompileInputs.cache
